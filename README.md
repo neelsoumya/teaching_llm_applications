@@ -96,16 +96,19 @@ Each week has:
 
 - More advanced topics
 
-- [Reasoning models and GRPO](materials/reasoning_models_GRPO.md)
+- [GPU and Flash Attention and benchmarking and profiling](materials/GPUs.md)
 
-
-<!--
-- [RLHF](materials/week07_finetuning_and_rlhf.md)
--->
+- [Mixture of experts (MoE)](materials/mixture_of_experts.md)
 
 - [Mechanistic Interpretability](materials/week14_mechanistic_interpretability.md)
 
 - [Audio and vision models](materials/audio_vision_models.md)
+
+- [Reasoning models and GRPO](materials/reasoning_models_GRPO.md)
+
+<!--
+- [RLHF](materials/week07_finetuning_and_rlhf.md)
+-->
 
 - [Different kinds of attention](materials/different_kinds_attention.md)
 

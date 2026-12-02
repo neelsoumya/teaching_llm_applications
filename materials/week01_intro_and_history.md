@@ -473,7 +473,51 @@ _Concept_ 🧩 🚀💡🔑🔐 some activations may have extreme values: model 
 
 ## Sharing attention heads
 
+- you may not need to attend to all words that came before you
+
 ![image](../images/share_heads.png)
+
+- different kinds of attention
+
+![image](../images/all_attention.png)
+
+
+- we usually forego of encoders
+
+- modern LLMs usually have decoders only (masked self attention)
+
+- we can apply this trick to all of these
+
+- choice of attention kind driven by latency, cost, compute
+
+- GQA is very common nowadays
+
+
+## Types of transformer based models
+
+- Encoder-decoder T5. Also see [architectures](architectures.md)
+
+- `span corruption`
+
+- Encoder only (BERT, RoBERTa)
+
+- geared for classification, sentiment classification (can be done using only encoder)
+
+![image](../images/encoder_only_bert.png)
+
+- decoder only (GPT)
+
+- has only masked self attention and feed-forward neural network (FFN)
+
+![image](../images/decoder_only_gpt.png)
+
+- initially the thought was that encoder was needed for downstream tasks
+
+- but due to computational cost we can get rid of it
+
+![image](../images/history_why_decoder.png)
+
+
 
 
 ## Cheatsheet

@@ -4,4 +4,27 @@
 
 - [Vision language action (VLA) models](https://neelsoumya.github.io/teaching_robots_navigation/LLM_robots.html#vision-language-action-vla-models)
 
-- [See practicals in VLA models section with video](https://neelsoumya.github.io/teaching_robots_navigation/LLM_robots.html#vision-language-action-vla-models)
+- [🎮 💡 🛠️ See practicals in VLA models section with video](https://neelsoumya.github.io/teaching_robots_navigation/LLM_robots.html#vision-language-action-vla-models)
+
+
+## Vision LLMs/VLMs and back to navigation
+
+- _Recap_ diagram for architecture of robot navigation
+
+- this is how we navigated and self localized without modern AI
+
+![image](../images/navigation_diagram_v2.png)
+
+- 🤔❓Can we use vision LLMs to detect landmarks and self localise?
+
+- [📝 Paper to read](https://personalpages.surrey.ac.uk/w.wang/papers/Yuan%20et%20al_TMM_2025.pdf)
+
+- some key plots from the paper above
+
+![image](../images/vlms_1.png)
+
+![image](../images/vlms_2.png)
+
+
+- [Vision LLMs/VLMs to self localize](vision_llms_for_drone_landmark_detection_self_localization.md)
+
