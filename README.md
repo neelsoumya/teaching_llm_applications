@@ -228,6 +228,10 @@ and see `assessment_do_not_upload` folder
 - [Timetables and semesters](https://www.york.ac.uk/staff/teaching/semesters/)
 
 
+## Graduate Teaching Assistant (GTA)
+
+- [GTA advertisement](materials/GTA_ad.md)
+
 ## Declaration
 
 >Parts of this course material are generated using generative AI. I take full responsibility for all content and have verified it. Lots of the text and material are also heavily inspired by other sources which are all detailed in this document. I take and make no claims to originality. These are just to be used as teaching notes.
