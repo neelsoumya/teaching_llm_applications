@@ -32,7 +32,7 @@ When teaching **ViT** and **CLIP** as the bridge between images/video and Large 
 
 Before ViT (Dosovitskiy et al., 2020), computer vision relied on Convolutional Neural Networks (CNNs) sliding local filters across pixels. ViT proves that a standard NLP Transformer works directly on images without convolutions.
 
-![Vision Transformer (ViT) Architecture](images/vit_architecture.png)
+![Vision Transformer (ViT) Architecture](../images/vit_architecture.png)
 
 * **Patchification:** Split an image (e.g., $224 \times 224$) into a grid of fixed-size patches (e.g., $16 \times 16$, yielding $14 \times 14 = 196$ patches).
 * **Linear Projection:** Flatten each patch into a vector and multiply by a learnable embedding matrix to create **patch tokens**—mathematically identical to word embeddings in an LLM.
@@ -45,7 +45,7 @@ Before ViT (Dosovitskiy et al., 2020), computer vision relied on Convolutional N
 
 A standalone ViT only predicts fixed class labels (such as ImageNet's 1,000 categories). **CLIP** (Contrastive Language–Image Pre-training, Radford et al., 2021) connects a vision encoder (ResNet or ViT) to a text Transformer so both modalities share the same embedding space.
 
-![CLIP Contrastive Pre-training Architecture](images/clip_contrastive_pretraining.png)
+![CLIP Contrastive Pre-training Architecture](../images/clip_contrastive_pretraining.png)
 
 * **Contrastive Pre-training:** Given a batch of $N$ `(image, caption)` pairs scraped from the web, CLIP encodes all $N$ images and $N$ texts into L2-normalized vectors.
 * **The Objective:** Maximize cosine similarity along the $N$ true pairs on the diagonal of the $N \times N$ similarity matrix, while minimizing similarity for the $N^2 - N$ mismatched off-diagonal pairs (symmetric cross-entropy / InfoNCE loss).
