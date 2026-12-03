@@ -94,9 +94,16 @@ Each week has:
 - [🤔❓ How does ChatGPT serve 900 million users? Engineering challenges and speedup tricks](materials/900m_users_chatGPT.md) 
 
 
+
 - More advanced topics
 
 - [GPU and Flash Attention and benchmarking and profiling](materials/GPUs.md)
+
+- [Resource accounting](materials/resource_accounting.md)
+
+- [Evaluation](materials/evaluation.md)
+
+
 
 - [Mixture of experts (MoE)](materials/mixture_of_experts.md)
 
@@ -314,6 +321,8 @@ teaching_llm_applications/
 
 ---
 
+<!--
+
 ## Week-by-Week Plan
 
 | Week | Topic | Lecture Notes | Practical |
@@ -445,9 +454,13 @@ python practicals/weekNN_practical.py
 
 ---
 
+-->
+
 ## Learning Objectives
 
 The objectives are organised by theme, expressed using measurable action verbs at masters level, and grounded in Bloom's revised taxonomy. They map directly to the weekly topics and assessments.
+
+<!--
 
 ### 1. Foundations and History *(Weeks 1–2)*
 
@@ -610,6 +623,8 @@ By the end of Week 18, students will be able to:
 - **Explain** why single-turn RLHF for LLMs can be treated as a bandit problem rather than requiring full multi-step RL machinery.
 
 ---
+
+-->
 
 ### Mapping to Bloom's Revised Taxonomy
 

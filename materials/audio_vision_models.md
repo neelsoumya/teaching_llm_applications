@@ -39,7 +39,7 @@
 
 - use images in [`practicals/saa_dgl_synthetic_images`](https://github.com/neelsoumya/teaching_robots_navigation/tree/main/practicals/saa_dgl_synthetic_images/gallery)
 
-- Introduction to [_CLIP_]()
+- Introduction to [_CLIP_](vit_and_clip_lecture.md)
 
 - see [`saa_dgl_drone_navigation.ipynb`](https://github.com/neelsoumya/teaching_robots_navigation/blob/main/practicals/saa_dgl_drone_navigation.ipynb)
 
