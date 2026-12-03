@@ -28,3 +28,17 @@
 
 - [Vision LLMs/VLMs to self localize](vision_llms_for_drone_landmark_detection_self_localization.md)
 
+
+## Practicals
+
+- [🛠️🎮 demo please 🙏 play around](VLM_as_noisy_landmark_sensor.html)
+
+- 🎮 Practical
+
+- see `saa_dgl_attribute_extraction.ipynb`
+
+- use images in `practicals/saa_dgl_synthetic_images`
+
+- Introduction to [_CLIP_]()
+
+- see `saa_dgl_drone_navigation.ipynb`
