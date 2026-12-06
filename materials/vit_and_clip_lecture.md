@@ -1,15 +1,16 @@
 # Vision Transformers (ViT) and CLIP: From Video Foundations to Multimodal LLMs
 
-*Lecture Preparation Guide & Teaching Material*
-
 ---
 
-- [CLIP Stanford course video](https://youtu.be/mQOK0Mfyrkk?si=eMlJNLYtBB4JhPc0)
+- [🎥 Video CLIP Stanford course video](https://youtu.be/mQOK0Mfyrkk?si=eMlJNLYtBB4JhPc0)
+
+- [🎥 Video Diffusion transfomers](https://youtu.be/Edr4uZFh4EE?si=ahqpG56_K6SSxEaF&t=3405)
 
 
-## 1. Recommended YouTube Study Path (Stanford CS231n — Spring 2025)
 
-The single best university resource for preparing this lecture is **Stanford CS231n (Spring 2025): Deep Learning for Computer Vision**, available for free on the **Stanford Online** YouTube channel. It directly covers the exact progression from vision fundamentals and video architectures to Vision Transformers, CLIP, and Multimodal LLMs (like LLaVA).
+## 1.  **Stanford CS231n (Spring 2025)**
+
+- Deep Learning for Computer Vision**, available for free on the **Stanford Online** YouTube channel. It directly covers the exact progression from vision fundamentals and video architectures to Vision Transformers, CLIP, and Multimodal LLMs (like LLaVA).
 
 Watch these specific lectures on the **Stanford Online** YouTube channel in order to build your foundation:
 
@@ -43,7 +44,9 @@ Before ViT (Dosovitskiy et al., 2020), computer vision relied on Convolutional N
 
 ### B. CLIP: Aligning Vision with Language
 
-A standalone ViT only predicts fixed class labels (such as ImageNet's 1,000 categories). **CLIP** (Contrastive Language–Image Pre-training, Radford et al., 2021) connects a vision encoder (ResNet or ViT) to a text Transformer so both modalities share the same embedding space.
+A standalone ViT only predicts fixed class labels (such as ImageNet's 1,000 categories). 
+
+- **CLIP** (Contrastive Language–Image Pre-training, Radford et al., 2021) connects a vision encoder (ResNet or ViT) to a text Transformer so both modalities share the same embedding space.
 
 ![CLIP Contrastive Pre-training Architecture](../images/clip_contrastive_pretraining.png)
 
