@@ -12,7 +12,7 @@
 
 - Deep Learning for Computer Vision**, available for free on the **Stanford Online** YouTube channel. It directly covers the exact progression from vision fundamentals and video architectures to Vision Transformers, CLIP, and Multimodal LLMs (like LLaVA).
 
-Watch these specific lectures on the **Stanford Online** YouTube channel in order to build your foundation:
+
 
 | Order | Lecture | Why It Fits Your Prep |
 | :--- | :--- | :--- |
