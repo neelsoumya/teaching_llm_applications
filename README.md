@@ -119,6 +119,8 @@ Each week has:
 
 - [Different kinds of attention](materials/different_kinds_attention.md)
 
+- [Agents](materials/agents.md)
+
 - [📝 Sarvam](materials/sarvam.md)
 
 - [Advanced topics](materials/advanced_topics.md)
@@ -235,7 +237,7 @@ and see `assessment_do_not_upload` folder
 - [Timetables and semesters](https://www.york.ac.uk/staff/teaching/semesters/)
 
 
-## Graduate Teaching Assistant (GTA)
+## Graduate Teaching Assistant (GTA) advertisement
 
 - [GTA advertisement](materials/GTA_ad.md)
 
@@ -254,7 +256,7 @@ and see `assessment_do_not_upload` folder
 
 - [Lecture notes by Francois Chollet](https://deeplearningwithpython.io/chapters/chapter15_language-models-and-the-transformer/)
 
-- [🤗 Huggingface resources on transformers](https://huggingface.co/learn/llm-course/chapter1/4)
+- [🤗 Huggingface resources on transformers](https://huggingface.co/learn/llm-course/chapter1/4) and [here](https://huggingface.co/learn/llm-course/chapter1/1)
 
 - [Stanford CME295](https://cme295.stanford.edu/) and [on youtube](https://www.youtube.com/watch?v=k5Fh-UgTuCo)
 
