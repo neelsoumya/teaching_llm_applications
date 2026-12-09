@@ -46,3 +46,9 @@
 - fuse GPS and 📸 camera
 
 - [`saa_dgl_gps_vision_fusion.ipynb`](https://github.com/neelsoumya/teaching_robots_navigation/blob/main/practicals/saa_dgl_gps_vision_fusion.ipynb)
+
+- how can you use _CLIP_ like models to navigate a robot?
+
+![image](../images/clip_robot.jpeg)
+
+- [🛠️🎮 demo please 🙏 play around Practical](practicals/clip_navigation_demo.ipynb) 
