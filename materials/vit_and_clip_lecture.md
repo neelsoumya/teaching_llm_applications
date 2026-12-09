@@ -24,6 +24,13 @@
 
 - [📹 video Stanford CS231n Vision Transformers](https://youtu.be/RQowiOF_FvQ?si=kCRox4AdfVVh0MFD&t=3882)
 
+
+> Core idea of `vision transformers`: separate picture into patches
+
+![image](images/vision_transformers.png)
+
+
+
 | **4** | **Lecture 16: Vision and Language** | Deep dive into **CLIP**, contrastive learning, zero-shot transfer, and how vision encoders plug into LLMs (e.g., LLaVA, Flamingo). |
 
 
