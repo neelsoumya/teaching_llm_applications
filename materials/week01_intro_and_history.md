@@ -4,8 +4,19 @@
 
 This first lecture sets the scene. We ask: *what is a language model, why has it become so powerful, and how did we get here?*
 
+[Segue to LLMs](https://neelsoumya.github.io/teaching_llm_applications/materials/week01_intro_and_history.html#part-2-the-deep-learning-revolution-15-mins)
 
-- A fantastic narrative arc for an introductory lecture. Framing the evolution of LLMs as a transition from the rigid, rules-based world of Good Old-Fashioned AI (GOFAI) to the fluid, pattern-matching world of deep learning gives students the perfect historical and technical context.
+[Why use `dimensionality reduction`](https://cambiotraining.github.io/ml-unsupervised/materials/walkthrough.html) using 📖 book example
+
+- _Recall_ how neural networks work using [backpropagation](https://teaching-neural-network-animation.streamlit.app/)
+
+- _Recall_ neural networks [animation](https://ncase.me/neurons/)
+
+- _Recall_ sigmoid nodes and join them up together to make a network
+
+- [Scanned notes intro LLM](materials/scanned_notes_intro_LLM.pdf)
+
+- Framing the evolution of LLMs as a transition from the rigid, rules-based world of Good Old-Fashioned AI (GOFAI) to the fluid, pattern-matching world of deep learning gives students the perfect historical and technical context.
 
 Just a quick, gentle correction on the vector math before you present it: the famous analogy formula is actually $\vec{w}_{king} - \vec{w}_{man} + \vec{w}_{woman} \approx \vec{w}_{queen}$, but you have the exact right idea!
 
