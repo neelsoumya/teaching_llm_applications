@@ -16,6 +16,8 @@ This first lecture sets the scene. We ask: *what is a language model, why has it
 
 - [Scanned notes intro LLM](materials/scanned_notes_intro_LLM.pdf)
 
+- [Polished notes intro to LLM](materials/intro_LLM_notes_latex.pdf)
+
 - Framing the evolution of LLMs as a transition from the rigid, rules-based world of Good Old-Fashioned AI (GOFAI) to the fluid, pattern-matching world of deep learning gives students the perfect historical and technical context.
 
 Just a quick, gentle correction on the vector math before you present it: the famous analogy formula is actually $\vec{w}_{king} - \vec{w}_{man} + \vec{w}_{woman} \approx \vec{w}_{queen}$, but you have the exact right idea!
