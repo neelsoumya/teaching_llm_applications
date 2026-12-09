@@ -27,11 +27,16 @@
 
 > Core idea of `vision transformers`: separate picture into patches
 
-![image](images/vision_transformers.png)
+![image](../images/vision_transformers.png)
 
 
 
 | **4** | **Lecture 16: Vision and Language** | Deep dive into **CLIP**, contrastive learning, zero-shot transfer, and how vision encoders plug into LLMs (e.g., LLaVA, Flamingo). |
+
+
+## 🛠️🎮 Practical
+
+- [🛠️🎮 _CLIP_ with navigation demo please 🙏 play around Practical](https://github.com/neelsoumya/teaching_robots_navigation/blob/main/practicals/clip_navigation_demo.ipynb) 
 
 
 
