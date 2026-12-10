@@ -12,6 +12,8 @@
 - 🛠️ My own annotated practical is available [here](https://github.com/neelsoumya/teaching_llm_applications/blob/main/practicals/annotated_transformer.ipynb)
 
 
+- [Practical inspired by Francois Chollet using `keras`](https://github.com/neelsoumya/teaching_llm_applications/blob/main/practicals/keras_Transformer_translation_practical.ipynb)
+
 - or locally using the following instructions
 
 ```bash

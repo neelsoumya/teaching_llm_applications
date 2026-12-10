@@ -138,7 +138,7 @@ Each week has:
 
 - [Other simple practical ideas from tutorial by Francois Chollet](https://neelsoumya.github.io/teaching_llm_applications/materials/transformers.html)
 
-- [🎮 Practical with_keras_ modified](../practicals/keras_Transformer_translation_practical.ipynb)
+- [🎮 Practical with_keras_ modified](https://github.com/neelsoumya/teaching_llm_applications/blob/main/practicals/keras_Transformer_translation_practical.ipynb)
 
 - [🎮 Practical with _keras_](https://www.tensorflow.org/text/tutorials/transformer)
 
