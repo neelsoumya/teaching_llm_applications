@@ -239,9 +239,10 @@ and see `assessment_do_not_upload` folder
 - [Timetables and semesters](https://www.york.ac.uk/staff/teaching/semesters/)
 
 
-## Graduate Teaching Assistant (GTA) advertisement
+## Graduate Teaching Assistant (GTA) advertisement and interview questions
 
 - [GTA advertisement](materials/GTA_ad.md)
+- [GTA interview questions](materials/GTA_interview_LLMA_2026_template.md)
 
 ## Declaration
 
