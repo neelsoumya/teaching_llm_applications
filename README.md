@@ -134,7 +134,7 @@ Each week has:
 
 - [Simple transformer (tiny) with backprop](https://github.com/neelsoumya/teaching_llm_applications/blob/main/practicals/simple_transformer_backprop.ipynb)
 
-- [Code and tutorial by Francois Chollet (VERY GOOD)](https://deeplearningwithpython.io/chapters/chapter15_language-models-and-the-transformer/)
+- [Code and tutorial by Francois Chollet (VERY GOOD)](https://deeplearningwithpython.io/chapters/chapter15_language-models-and-the-transformer/) and [here](https://www.tensorflow.org/text/tutorials/transformer)
 
 - [Other simple practical ideas from tutorial by Francois Chollet](https://neelsoumya.github.io/teaching_llm_applications/materials/transformers.html)
 

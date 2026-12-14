@@ -5,6 +5,12 @@
 
 - Run [notebook](https://github.com/neelsoumya/teaching_llm_applications/blob/main/practicals/transformer.ipynb) in Google Colab
 
+- [Modified transformer tutorial using `keras` (originally by Francois Chollet)](https://github.com/neelsoumya/teaching_llm_applications/blob/main/practicals/keras_Transformer_translation_practical.ipynb)
+
+- [Original transformer tutorial by Francois Chollet](https://deeplearningwithpython.io/chapters/chapter15_language-models-and-the-transformer/) 
+
+- [Detailed tutorial of _transformer_ by creator of `keras` Francois Chollet](https://www.tensorflow.org/text/tutorials/transformer)
+
 - [Harvard SEAS resource on transformer practical](https://nlp.seas.harvard.edu/2018/04/03/attention.html)
 
 - Please note that the material above is a Harvard SEAS resource on transformers and a great resource
@@ -53,6 +59,20 @@
 - [positional encoding](https://www.tensorflow.org/text/tutorials/transformer)
 
 - [🎥 Video simple explanation of positional encoding](https://youtube.com/shorts/rrrL8ebPgYU)
+
+
+## What is attention?
+
+- _Concept_ 🧩 🚀 [from tutorial](https://www.tensorflow.org/text/tutorials/transformer)
+
+> The common comparison is that this operation is like a _dictionary lookup_. A fuzzy, _differentiable_, vectorized dictionary lookup.
+
+## Why not RNNs and CNNs?
+
+> The RNN allows information to flow all the way across the sequence, but it passes through many processing steps to get there (limiting gradient flow). These RNN steps have to be run sequentially and so the RNN is less able to take advantage of modern parallel devices.
+
+
+> In the CNN each location can be processed in parallel, but it only provides a limited receptive field. The receptive field only grows linearly with the number of CNN layers
 
 
 ## Intro to transformers (Jay Alammar course)
