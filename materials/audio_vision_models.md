@@ -29,6 +29,34 @@
 - [Vision LLMs/VLMs to self localize](vision_llms_for_drone_landmark_detection_self_localization.md)
 
 
+## Vision transformer (VIT)
+
+- [Vision transformers](https://neelsoumya.github.io/teaching_robots_navigation/LLM_robots.html#vision-transformers)
+
+
+- [🛝 Slides](https://cs231n.stanford.edu/slides/2026/lecture_8.pdf)
+
+- [📹 video Stanford CS231n Vision Transformers](https://youtu.be/RQowiOF_FvQ?si=kCRox4AdfVVh0MFD&t=3882)
+
+> 💡 Core idea of vision transformers: separate picture into patches
+
+![image](images/vision_transformers.png)
+
+
+## Do vision language models (VLMs) understand space?
+
+- [Paper to read 📖 ](https://arxiv.org/pdf/2605.20448)
+
+- `Model`: Qwen3-VL-8B-Thinking
+
+- TODO: practical with this 
+- TODO practical on activation patching, link to [mechanistic interpretability](explainableAI.md)and [here](week14_mechanistic_interpretability.md)
+
+
+## 3D Vision Language Models (3D-VLM)
+
+- [N3D-VLM](https://n3d-vlm.github.io/)
+
 ## Practicals
 
 - [🛠️🎮 demo please 🙏 play around](VLM_as_noisy_landmark_sensor.html)
