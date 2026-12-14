@@ -67,12 +67,38 @@
 
 > The common comparison is that this operation is like a _dictionary lookup_. A fuzzy, _differentiable_, vectorized dictionary lookup.
 
+- For a very good high level overview of [_Transformers_ see Figure 2.11](https://www.cse.iitb.ac.in/~mythili/sysml/book/overview-of-deep-learning-concepts.pdf)
+
+
 ## Why not RNNs and CNNs?
 
 > The RNN allows information to flow all the way across the sequence, but it passes through many processing steps to get there (limiting gradient flow). These RNN steps have to be run sequentially and so the RNN is less able to take advantage of modern parallel devices.
 
 
 > In the CNN each location can be processed in parallel, but it only provides a limited receptive field. The receptive field only grows linearly with the number of CNN layers
+
+
+## Excellent overview of deep learning concepts and Attention from IIT Mumbai
+
+- [overview of deep learning concepts and _Attention_ from IIT Mumbai](https://www.cse.iitb.ac.in/~mythili/sysml/book/overview-of-deep-learning-concepts-slides.pdf)
+
+## Decoding strategy
+
+- [Decoding strategy](https://www.cse.iitb.ac.in/~mythili/sysml/book/overview-of-deep-learning-concepts.pdf)
+
+- Greedy
+
+- Random
+
+- Temperature sampling
+
+- Top _p_
+
+- Beam search
+
+## LLM inference
+
+- [LLM inference see Figure 8.1](https://www.cse.iitb.ac.in/~mythili/sysml/book/llm-inference.pdf)
 
 
 ## Intro to transformers (Jay Alammar course)
@@ -130,7 +156,9 @@
 
 - 🤔 ❓ Why do you need a feed forward layer after attention? 
 
-- While the self-attention mechanism computes contextual relationships across tokens, the position-wise feed-forward network (FFN) operates on each token independently to perform non-linear feature transformation and store parametric knowledge. Functioning typically as a two-layer perceptron that expands the hidden dimension (e.g., from $d_{\text{model}}$ to $4d_{\text{model}}$) before projecting it back, the FFN applies non-linear activation functions (such as GELU or SwiGLU) to act as an associative key-value memory, retrieving factual information and higher-level concepts. In essence, while self-attention determines how information is gathered across sequence positions, the FFN processes and synthesizes that gathered context within each token representation.
+- While the self-attention mechanism computes contextual relationships across tokens, the position-wise feed-forward network (FFN) operates on each token independently to perform non-linear feature transformation and store parametric knowledge. 
+
+- Functioning typically as a two-layer perceptron that expands the hidden dimension (e.g., from $d_{\text{model}}$ to $4d_{\text{model}}$) before projecting it back, the FFN applies non-linear activation functions (such as GELU or SwiGLU) to act as an associative key-value memory, retrieving factual information and higher-level concepts. In essence, while self-attention determines how information is gathered across sequence positions, the FFN processes and synthesizes that gathered context within each token representation.
 
 - _Concept_ 🧩 🚀 all concepts explained in one diagram:
 
@@ -195,7 +223,6 @@
 - 🤔 ❓ when do you stop?
 
 - the `stop` token
-
 
 - _Concept_ 🧩 🚀 why can't you just use the encoder stack in a decoder only transformer? (_Self attention here is different!_)
 
